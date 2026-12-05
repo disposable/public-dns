@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "corpus_version": "dev",
-  "generated_at": "2026-12-04T03:11:43Z",
+  "generated_at": "2026-12-05T10:42:41Z",
   "probes": [
     {
       "id": "positive-exact-a-root-servers-net-a",
