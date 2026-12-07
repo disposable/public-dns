@@ -1,1424 +1,1424 @@
 {
-  "run_id": "47638081272_2026-12-06T10:58:41+00:00",
-  "run_date": "2026-12-06",
-  "previous_run_id": "47510652852_2026-12-05T11:20:10+00:00",
-  "previous_run_date": "2026-12-05",
-  "added_count": 1182,
+  "run_id": "47811144842_2026-12-07T12:08:11+00:00",
+  "run_date": "2026-12-07",
+  "previous_run_id": "47638081272_2026-12-06T10:58:41+00:00",
+  "previous_run_date": "2026-12-06",
+  "added_count": 1431,
   "added": [
-    "dns-tcp|1.1.185.211|53",
-    "dns-tcp|1.179.208.81|53",
-    "dns-tcp|1.21.10.81|53",
-    "dns-tcp|102.133.139.27|53",
-    "dns-tcp|103.119.228.139|53",
-    "dns-tcp|103.132.52.31|53",
-    "dns-tcp|103.146.54.0|53",
-    "dns-tcp|103.146.54.112|53",
-    "dns-tcp|103.146.54.146|53",
-    "dns-tcp|103.146.54.177|53",
-    "dns-tcp|103.146.54.182|53",
-    "dns-tcp|103.146.54.189|53",
-    "dns-tcp|103.146.54.217|53",
-    "dns-tcp|103.146.54.72|53",
-    "dns-tcp|103.156.57.185|53",
-    "dns-tcp|103.156.86.29|53",
-    "dns-tcp|103.164.85.66|53",
-    "dns-tcp|103.173.133.1|53",
-    "dns-tcp|103.175.84.33|53",
-    "dns-tcp|103.35.140.52|53",
-    "dns-tcp|103.40.132.122|53",
-    "dns-tcp|103.92.204.0|53",
-    "dns-tcp|103.92.204.129|53",
-    "dns-tcp|103.92.204.130|53",
-    "dns-tcp|103.92.204.131|53",
-    "dns-tcp|103.92.204.132|53",
-    "dns-tcp|103.92.204.133|53",
-    "dns-tcp|103.92.204.134|53",
-    "dns-tcp|103.92.204.135|53",
-    "dns-tcp|103.92.204.136|53",
-    "dns-tcp|103.92.204.137|53",
-    "dns-tcp|103.92.204.138|53",
-    "dns-tcp|103.92.204.140|53",
-    "dns-tcp|103.92.204.141|53",
-    "dns-tcp|103.92.204.142|53",
-    "dns-tcp|103.92.204.143|53",
-    "dns-tcp|103.92.204.1|53",
-    "dns-tcp|103.92.204.24|53",
-    "dns-tcp|103.92.204.252|53",
-    "dns-tcp|103.92.204.253|53",
-    "dns-tcp|103.92.204.255|53",
-    "dns-tcp|103.92.204.25|53",
-    "dns-tcp|103.92.204.26|53",
-    "dns-tcp|103.92.204.27|53",
-    "dns-tcp|103.92.204.28|53",
-    "dns-tcp|103.92.204.29|53",
-    "dns-tcp|103.92.204.2|53",
-    "dns-tcp|103.92.204.30|53",
-    "dns-tcp|103.92.204.31|53",
-    "dns-tcp|103.92.204.3|53",
-    "dns-tcp|103.92.204.4|53",
-    "dns-tcp|103.92.204.56|53",
-    "dns-tcp|103.92.204.57|53",
-    "dns-tcp|103.92.204.58|53",
-    "dns-tcp|103.92.204.59|53",
-    "dns-tcp|103.92.204.5|53",
-    "dns-tcp|103.92.204.60|53",
-    "dns-tcp|103.92.204.61|53",
-    "dns-tcp|103.92.204.62|53",
-    "dns-tcp|103.92.204.63|53",
-    "dns-tcp|103.92.204.64|53",
-    "dns-tcp|103.92.204.65|53",
-    "dns-tcp|103.92.204.66|53",
-    "dns-tcp|103.92.204.67|53",
-    "dns-tcp|103.92.204.68|53",
-    "dns-tcp|103.92.204.69|53",
-    "dns-tcp|103.92.204.6|53",
-    "dns-tcp|103.92.204.70|53",
-    "dns-tcp|103.92.204.71|53",
-    "dns-tcp|103.92.204.7|53",
-    "dns-tcp|103.92.204.98|53",
-    "dns-tcp|103.92.206.130|53",
-    "dns-tcp|103.95.110.105|53",
-    "dns-tcp|105.247.182.102|53",
-    "dns-tcp|109.105.40.34|53",
-    "dns-tcp|109.111.229.198|53",
-    "dns-tcp|109.111.8.0|53",
-    "dns-tcp|109.68.14.61|53",
-    "dns-tcp|110.164.241.236|53",
-    "dns-tcp|110.49.95.45|53",
-    "dns-tcp|110.77.136.146|53",
-    "dns-tcp|113.52.197.14|53",
-    "dns-tcp|117.121.202.137|53",
-    "dns-tcp|117.121.202.49|53",
-    "dns-tcp|117.121.202.89|53",
-    "dns-tcp|118.175.16.66|53",
-    "dns-tcp|119.10.181.138|53",
-    "dns-tcp|119.110.212.115|53",
-    "dns-tcp|119.156.24.134|53",
-    "dns-tcp|119.92.143.96|53",
-    "dns-tcp|119.93.198.69|53",
-    "dns-tcp|121.146.121.183|53",
-    "dns-tcp|121.185.49.175|53",
-    "dns-tcp|121.188.121.59|53",
-    "dns-tcp|122.116.8.109|53",
-    "dns-tcp|122.155.129.43|53",
-    "dns-tcp|122.52.229.125|53",
-    "dns-tcp|122.54.69.130|53",
-    "dns-tcp|123.176.4.227|53",
-    "dns-tcp|124.106.123.241|53",
-    "dns-tcp|124.106.151.65|53",
-    "dns-tcp|124.106.234.45|53",
-    "dns-tcp|125.140.204.47|53",
-    "dns-tcp|125.209.101.172|53",
-    "dns-tcp|126.249.64.222|53",
-    "dns-tcp|137.255.4.17|53",
-    "dns-tcp|138.186.155.1|53",
-    "dns-tcp|138.91.252.187|53",
-    "dns-tcp|138.99.205.1|53",
-    "dns-tcp|139.91.235.18|53",
-    "dns-tcp|14.224.129.15|53",
-    "dns-tcp|14.51.109.49|53",
-    "dns-tcp|143.0.111.78|53",
-    "dns-tcp|145.239.196.217|53",
-    "dns-tcp|146.158.30.143|53",
-    "dns-tcp|148.240.22.102|53",
-    "dns-tcp|148.78.200.7|53",
-    "dns-tcp|150.129.120.215|53",
-    "dns-tcp|152.206.201.49|53",
-    "dns-tcp|153.19.89.41|53",
-    "dns-tcp|154.66.240.30|53",
-    "dns-tcp|154.70.149.42|53",
-    "dns-tcp|160.191.154.151|53",
-    "dns-tcp|168.121.97.42|53",
-    "dns-tcp|169.47.157.77|53",
-    "dns-tcp|170.150.155.85|53",
-    "dns-tcp|170.239.207.211|53",
-    "dns-tcp|170.83.240.248|53",
-    "dns-tcp|174.141.212.61|53",
-    "dns-tcp|176.103.72.103|53",
-    "dns-tcp|177.144.128.64|53",
-    "dns-tcp|177.152.93.246|53",
-    "dns-tcp|177.221.41.221|53",
-    "dns-tcp|177.234.226.92|53",
-    "dns-tcp|177.241.245.222|53",
-    "dns-tcp|177.25.55.218|53",
-    "dns-tcp|177.52.247.201|53",
-    "dns-tcp|178.183.124.134|53",
-    "dns-tcp|178.219.173.190|53",
-    "dns-tcp|178.219.174.3|53",
-    "dns-tcp|178.234.43.18|53",
-    "dns-tcp|178.69.14.158|53",
-    "dns-tcp|178.72.73.23|53",
-    "dns-tcp|179.191.66.250|53",
-    "dns-tcp|179.228.207.216|53",
-    "dns-tcp|180.211.183.206|53",
-    "dns-tcp|181.115.184.75|53",
-    "dns-tcp|181.129.117.226|53",
-    "dns-tcp|181.129.70.106|53",
-    "dns-tcp|181.205.142.178|53",
-    "dns-tcp|181.205.206.162|53",
-    "dns-tcp|181.209.72.90|53",
-    "dns-tcp|181.209.86.250|53",
-    "dns-tcp|181.48.92.218|53",
-    "dns-tcp|182.93.84.123|53",
-    "dns-tcp|184.184.114.202|53",
-    "dns-tcp|185.121.110.228|53",
-    "dns-tcp|185.14.214.60|53",
-    "dns-tcp|185.186.80.122|53",
-    "dns-tcp|185.230.6.220|53",
-    "dns-tcp|185.38.208.200|53",
-    "dns-tcp|185.81.9.44|53",
-    "dns-tcp|186.0.171.147|53",
-    "dns-tcp|186.0.171.36|53",
-    "dns-tcp|186.151.152.210|53",
-    "dns-tcp|186.215.192.243|53",
-    "dns-tcp|186.5.211.1|53",
-    "dns-tcp|186.68.87.82|53",
-    "dns-tcp|186.97.218.42|53",
-    "dns-tcp|187.108.43.1|53",
-    "dns-tcp|187.216.100.162|53",
-    "dns-tcp|187.95.18.51|53",
-    "dns-tcp|188.170.5.117|53",
-    "dns-tcp|189.112.160.165|53",
-    "dns-tcp|189.126.93.129|53",
-    "dns-tcp|189.195.30.67|53",
-    "dns-tcp|190.0.32.94|53",
-    "dns-tcp|190.105.214.36|53",
-    "dns-tcp|190.111.246.128|53",
-    "dns-tcp|190.113.125.182|53",
-    "dns-tcp|190.113.190.162|53",
-    "dns-tcp|190.120.188.98|53",
-    "dns-tcp|190.145.164.130|53",
-    "dns-tcp|190.152.219.135|53",
-    "dns-tcp|190.82.70.214|53",
-    "dns-tcp|191.240.254.238|53",
-    "dns-tcp|191.36.233.57|53",
-    "dns-tcp|191.97.8.148|53",
-    "dns-tcp|193.56.148.228|53",
-    "dns-tcp|193.93.237.230|53",
-    "dns-tcp|194.135.230.86|53",
-    "dns-tcp|194.249.67.20|53",
-    "dns-tcp|194.44.103.21|53",
-    "dns-tcp|194.58.32.42|53",
-    "dns-tcp|194.88.54.158|53",
-    "dns-tcp|195.208.108.75|53",
-    "dns-tcp|195.225.48.17|53",
-    "dns-tcp|196.25.155.102|53",
-    "dns-tcp|197.230.174.153|53",
-    "dns-tcp|197.232.52.61|53"
-  ],
-  "removed_count": 1615,
-  "removed": [
+    "dns-tcp|1.179.166.229|53",
+    "dns-tcp|1.179.175.130|53",
     "dns-tcp|1.34.58.188|53",
     "dns-tcp|1.9.70.86|53",
     "dns-tcp|1.9.70.93|53",
     "dns-tcp|101.255.119.209|53",
     "dns-tcp|102.135.217.69|53",
+    "dns-tcp|102.218.172.222|53",
     "dns-tcp|102.33.47.78|53",
-    "dns-tcp|102.64.76.49|53",
     "dns-tcp|103.102.250.102|53",
-    "dns-tcp|103.102.250.37|53",
-    "dns-tcp|103.105.64.163|53",
-    "dns-tcp|103.137.10.193|53",
+    "dns-tcp|103.110.10.214|53",
+    "dns-tcp|103.12.31.83|53",
+    "dns-tcp|103.134.44.222|53",
+    "dns-tcp|103.138.51.141|53",
     "dns-tcp|103.146.54.121|53",
     "dns-tcp|103.146.54.131|53",
     "dns-tcp|103.147.190.98|53",
-    "dns-tcp|103.148.130.112|53",
-    "dns-tcp|103.169.39.253|53",
     "dns-tcp|103.171.183.193|53",
     "dns-tcp|103.18.138.20|53",
-    "dns-tcp|103.67.152.193|53",
-    "dns-tcp|103.84.119.230|53",
-    "dns-tcp|103.95.148.6|53",
-    "dns-tcp|103.99.110.113|53",
+    "dns-tcp|103.228.35.43|53",
+    "dns-tcp|105.243.201.129|53",
     "dns-tcp|107.241.170.173|53",
     "dns-tcp|107.241.236.106|53",
+    "dns-tcp|107.84.189.131|53",
     "dns-tcp|108.170.125.46|53",
     "dns-tcp|109.107.65.209|53",
-    "dns-tcp|109.110.238.65|53",
     "dns-tcp|109.111.112.58|53",
+    "dns-tcp|109.160.96.238|53",
+    "dns-tcp|109.241.142.194|53",
     "dns-tcp|109.68.15.212|53",
     "dns-tcp|110.164.151.194|53",
     "dns-tcp|110.164.71.170|53",
-    "dns-tcp|110.49.11.170|53",
     "dns-tcp|110.77.149.172|53",
     "dns-tcp|112.172.7.207|53",
     "dns-tcp|112.199.115.40|53",
     "dns-tcp|113.160.116.252|53",
     "dns-tcp|113.160.226.179|53",
-    "dns-tcp|113.163.222.44|53",
     "dns-tcp|113.164.80.4|53",
-    "dns-tcp|113.22.113.64|53",
     "dns-tcp|113.52.201.122|53",
     "dns-tcp|114.130.5.5|53",
     "dns-tcp|114.33.89.166|53",
-    "dns-tcp|115.146.189.170|53",
+    "dns-tcp|115.146.192.90|53",
     "dns-tcp|115.146.249.49|53",
     "dns-tcp|115.146.250.193|53",
-    "dns-tcp|115.147.62.56|53",
+    "dns-tcp|115.146.252.198|53",
     "dns-tcp|115.160.160.146|53",
     "dns-tcp|115.20.146.125|53",
     "dns-tcp|115.73.220.183|53",
-    "dns-tcp|115.79.48.236|53",
     "dns-tcp|117.2.18.50|53",
+    "dns-tcp|117.2.80.119|53",
+    "dns-tcp|118.163.151.102|53",
     "dns-tcp|118.175.12.189|53",
     "dns-tcp|118.179.84.158|53",
-    "dns-tcp|118.69.126.37|53",
     "dns-tcp|118.69.157.184|53",
-    "dns-tcp|118.69.246.104|53",
-    "dns-tcp|118.69.65.41|53",
-    "dns-tcp|118.70.179.56|53",
     "dns-tcp|12.12.131.134|53",
     "dns-tcp|12.216.22.17|53",
+    "dns-tcp|121.136.211.5|53",
     "dns-tcp|121.146.151.110|53",
     "dns-tcp|121.166.237.218|53",
     "dns-tcp|121.187.145.209|53",
+    "dns-tcp|121.187.165.74|53",
+    "dns-tcp|121.58.248.195|53",
     "dns-tcp|122.0.23.51|53",
-    "dns-tcp|122.0.23.59|53",
     "dns-tcp|122.1.33.1|53",
     "dns-tcp|122.2.5.42|53",
-    "dns-tcp|122.2.65.202|53",
     "dns-tcp|122.2.76.81|53",
     "dns-tcp|122.211.89.209|53",
     "dns-tcp|122.252.222.157|53",
-    "dns-tcp|122.52.117.51|53",
     "dns-tcp|122.53.190.38|53",
-    "dns-tcp|122.54.221.215|53",
     "dns-tcp|122.54.23.49|53",
     "dns-tcp|122.54.86.1|53",
     "dns-tcp|122.55.158.162|53",
     "dns-tcp|122.55.159.150|53",
     "dns-tcp|122.55.236.166|53",
-    "dns-tcp|123.176.4.39|53",
     "dns-tcp|123.25.15.217|53",
-    "dns-tcp|123.252.213.156|53",
-    "dns-tcp|123.30.184.141|53",
-    "dns-tcp|123.49.39.106|53",
     "dns-tcp|124.105.151.86|53",
     "dns-tcp|124.105.212.194|53",
     "dns-tcp|124.106.235.59|53",
     "dns-tcp|124.107.126.1|53",
-    "dns-tcp|124.82.2.186|53",
     "dns-tcp|125.209.76.174|53",
+    "dns-tcp|125.212.237.1|53",
     "dns-tcp|125.227.35.90|53",
-    "dns-tcp|125.227.77.87|53",
     "dns-tcp|125.228.169.101|53",
-    "dns-tcp|125.63.106.202|53",
+    "dns-tcp|125.228.209.195|53",
     "dns-tcp|128.127.90.39|53",
     "dns-tcp|128.92.65.181|53",
     "dns-tcp|130.105.145.84|53",
     "dns-tcp|130.244.126.99|53",
-    "dns-tcp|138.255.167.106|53",
+    "dns-tcp|134.236.245.30|53",
     "dns-tcp|14.160.87.86|53",
-    "dns-tcp|14.161.36.134|53",
     "dns-tcp|14.198.168.140|53",
-    "dns-tcp|14.198.169.236|53",
     "dns-tcp|14.232.210.33|53",
     "dns-tcp|14.241.236.220|53",
     "dns-tcp|14.46.44.115|53",
+    "dns-tcp|14.54.45.213|53",
     "dns-tcp|141.0.102.130|53",
-    "dns-tcp|141.101.234.131|53",
+    "dns-tcp|146.0.23.67|53",
     "dns-tcp|146.196.50.78|53",
+    "dns-tcp|146.71.84.161|53",
     "dns-tcp|146.88.38.231|53",
-    "dns-tcp|147.50.18.146|53",
     "dns-tcp|147.50.47.181|53",
     "dns-tcp|147.50.47.185|53",
     "dns-tcp|147.50.47.189|53",
-    "dns-tcp|151.237.111.135|53",
+    "dns-tcp|148.102.51.97|53",
+    "dns-tcp|148.76.114.50|53",
     "dns-tcp|152.200.186.94|53",
-    "dns-tcp|153.19.89.89|53",
+    "dns-tcp|152.32.80.251|53",
     "dns-tcp|153.246.37.6|53",
+    "dns-tcp|154.160.70.6|53",
+    "dns-tcp|158.75.195.29|53",
     "dns-tcp|161.0.66.210|53",
-    "dns-tcp|161.0.66.211|53",
-    "dns-tcp|161.0.66.212|53",
-    "dns-tcp|161.49.215.50|53",
-    "dns-tcp|161.82.184.70|53",
-    "dns-tcp|162.19.58.10|53",
-    "dns-tcp|162.247.183.205|53",
-    "dns-tcp|165.140.185.34|53",
-    "dns-tcp|165.16.116.172|53",
     "dns-tcp|165.173.3.212|53",
-    "dns-tcp|167.128.4.101|53",
     "dns-tcp|167.98.161.42|53",
-    "dns-tcp|168.100.172.1|53",
     "dns-tcp|168.181.247.10|53",
     "dns-tcp|168.181.247.29|53",
     "dns-tcp|168.181.247.2|53",
-    "dns-tcp|170.238.239.67|53",
-    "dns-tcp|171.224.241.161|53",
+    "dns-tcp|168.197.201.34|53",
+    "dns-tcp|169.255.135.218|53",
+    "dns-tcp|171.25.166.131|53",
+    "dns-tcp|174.141.211.124|53",
+    "dns-tcp|175.143.75.9|53",
     "dns-tcp|176.102.128.154|53",
     "dns-tcp|176.102.137.49|53",
     "dns-tcp|176.212.120.1|53",
     "dns-tcp|176.53.10.136|53",
-    "dns-tcp|177.10.162.82|53",
     "dns-tcp|177.152.104.139|53",
     "dns-tcp|177.223.234.119|53",
-    "dns-tcp|177.234.212.94|53",
-    "dns-tcp|177.234.245.105|53",
-    "dns-tcp|177.66.0.46|53",
-    "dns-tcp|177.91.75.139|53",
+    "dns-tcp|177.87.57.15|53",
+    "dns-tcp|178.134.155.82|53",
     "dns-tcp|178.177.15.165|53",
-    "dns-tcp|178.210.129.42|53",
-    "dns-tcp|178.214.241.150|53",
-    "dns-tcp|178.222.249.245|53",
+    "dns-tcp|178.182.229.131|53",
+    "dns-tcp|178.219.163.177|53",
+    "dns-tcp|178.220.230.54|53",
     "dns-tcp|178.222.250.29|53",
+    "dns-tcp|178.234.40.217|53",
+    "dns-tcp|178.234.43.28|53",
     "dns-tcp|178.234.43.59|53",
-    "dns-tcp|178.46.159.220|53",
-    "dns-tcp|178.73.51.106|53",
+    "dns-tcp|178.33.45.223|53",
     "dns-tcp|179.1.133.89|53",
+    "dns-tcp|179.111.216.102|53",
     "dns-tcp|181.114.118.242|53",
-    "dns-tcp|181.114.212.34|53",
-    "dns-tcp|181.114.59.245|53",
-    "dns-tcp|181.118.148.189|53",
-    "dns-tcp|181.129.121.42|53",
-    "dns-tcp|181.129.14.3|53",
     "dns-tcp|181.129.57.146|53",
     "dns-tcp|181.143.196.83|53",
     "dns-tcp|181.143.37.202|53",
-    "dns-tcp|181.177.141.190|53",
     "dns-tcp|181.204.232.2|53",
-    "dns-tcp|181.205.28.162|53",
-    "dns-tcp|181.205.34.122|53",
     "dns-tcp|181.205.7.26|53",
-    "dns-tcp|181.37.140.71|53",
-    "dns-tcp|181.40.92.86|53",
     "dns-tcp|181.57.149.82|53",
-    "dns-tcp|182.75.174.228|53",
     "dns-tcp|182.93.25.98|53",
-    "dns-tcp|185.106.131.224|53",
+    "dns-tcp|183.100.49.21|53",
+    "dns-tcp|184.164.96.251|53",
     "dns-tcp|185.109.169.66|53",
-    "dns-tcp|185.12.227.99|53",
+    "dns-tcp|185.116.229.115|53",
+    "dns-tcp|185.132.201.202|53",
     "dns-tcp|185.134.232.35|53",
-    "dns-tcp|185.139.125.150|53",
-    "dns-tcp|185.14.150.6|53",
-    "dns-tcp|185.174.211.155|53",
+    "dns-tcp|185.170.35.229|53",
     "dns-tcp|185.188.218.86|53",
     "dns-tcp|185.189.100.92|53",
     "dns-tcp|185.190.40.87|53",
-    "dns-tcp|185.229.100.191|53",
+    "dns-tcp|185.44.216.221|53",
     "dns-tcp|185.47.209.34|53",
-    "dns-tcp|185.49.111.249|53",
+    "dns-tcp|185.60.178.253|53",
+    "dns-tcp|185.90.73.17|53",
     "dns-tcp|186.195.225.250|53",
-    "dns-tcp|186.236.102.88|53",
     "dns-tcp|186.238.18.99|53",
-    "dns-tcp|186.250.118.34|53",
     "dns-tcp|186.96.145.231|53",
-    "dns-tcp|187.0.207.126|53",
     "dns-tcp|187.103.15.117|53",
     "dns-tcp|187.111.31.78|53",
     "dns-tcp|187.120.173.2|53",
     "dns-tcp|187.216.41.205|53",
-    "dns-tcp|187.217.225.181|53"
+    "dns-tcp|187.217.225.181|53",
+    "dns-tcp|187.44.188.134|53",
+    "dns-tcp|188.0.167.35|53",
+    "dns-tcp|188.165.135.96|53",
+    "dns-tcp|188.36.126.131|53",
+    "dns-tcp|189.196.17.222|53",
+    "dns-tcp|189.203.141.69|53",
+    "dns-tcp|189.206.218.22|53",
+    "dns-tcp|190.119.186.205|53",
+    "dns-tcp|190.121.144.48|53",
+    "dns-tcp|190.124.166.45|53",
+    "dns-tcp|190.13.210.148|53",
+    "dns-tcp|190.145.196.114|53",
+    "dns-tcp|190.202.135.58|53",
+    "dns-tcp|190.216.56.107|53",
+    "dns-tcp|190.248.143.210|53",
+    "dns-tcp|190.5.81.230|53",
+    "dns-tcp|190.6.31.100|53",
+    "dns-tcp|190.85.117.140|53",
+    "dns-tcp|190.85.118.18|53",
+    "dns-tcp|191.100.20.116|53",
+    "dns-tcp|191.241.161.70|53",
+    "dns-tcp|191.241.245.108|53",
+    "dns-tcp|191.97.53.229|53",
+    "dns-tcp|192.116.91.229|53",
+    "dns-tcp|192.3.26.101|53",
+    "dns-tcp|193.238.33.131|53",
+    "dns-tcp|193.39.71.5|53",
+    "dns-tcp|194.12.15.222|53",
+    "dns-tcp|194.150.118.100|53",
+    "dns-tcp|194.30.145.73|53"
+  ],
+  "removed_count": 1243,
+  "removed": [
+    "dns-tcp|1.1.185.211|53",
+    "dns-tcp|1.176.59.222|53",
+    "dns-tcp|1.179.208.81|53",
+    "dns-tcp|103.110.8.142|53",
+    "dns-tcp|103.146.54.0|53",
+    "dns-tcp|103.146.54.104|53",
+    "dns-tcp|103.146.54.182|53",
+    "dns-tcp|103.146.54.185|53",
+    "dns-tcp|103.146.54.24|53",
+    "dns-tcp|103.146.54.46|53",
+    "dns-tcp|103.146.54.72|53",
+    "dns-tcp|103.146.54.90|53",
+    "dns-tcp|103.146.54.91|53",
+    "dns-tcp|103.153.66.103|53",
+    "dns-tcp|103.153.66.34|53",
+    "dns-tcp|103.156.57.137|53",
+    "dns-tcp|103.156.86.29|53",
+    "dns-tcp|103.161.42.2|53",
+    "dns-tcp|103.164.113.178|53",
+    "dns-tcp|103.164.85.56|53",
+    "dns-tcp|103.173.133.1|53",
+    "dns-tcp|103.175.84.33|53",
+    "dns-tcp|103.247.22.70|53",
+    "dns-tcp|103.84.119.192|53",
+    "dns-tcp|103.84.119.226|53",
+    "dns-tcp|103.95.110.105|53",
+    "dns-tcp|105.243.179.28|53",
+    "dns-tcp|105.243.213.211|53",
+    "dns-tcp|105.247.182.102|53",
+    "dns-tcp|109.111.229.198|53",
+    "dns-tcp|109.248.157.46|53",
+    "dns-tcp|109.92.133.78|53",
+    "dns-tcp|110.164.241.236|53",
+    "dns-tcp|110.49.95.45|53",
+    "dns-tcp|112.133.192.89|53",
+    "dns-tcp|112.186.103.96|53",
+    "dns-tcp|112.76.169.12|53",
+    "dns-tcp|113.160.117.38|53",
+    "dns-tcp|113.161.71.132|53",
+    "dns-tcp|113.196.55.130|53",
+    "dns-tcp|114.199.226.206|53",
+    "dns-tcp|116.58.187.189|53",
+    "dns-tcp|117.121.202.49|53",
+    "dns-tcp|117.206.156.235|53",
+    "dns-tcp|118.103.239.9|53",
+    "dns-tcp|118.69.134.83|53",
+    "dns-tcp|119.10.181.138|53",
+    "dns-tcp|119.156.24.134|53",
+    "dns-tcp|119.204.114.172|53",
+    "dns-tcp|119.204.65.93|53",
+    "dns-tcp|119.226.62.182|53",
+    "dns-tcp|119.59.117.3|53",
+    "dns-tcp|119.92.143.96|53",
+    "dns-tcp|119.92.65.97|53",
+    "dns-tcp|12.107.114.42|53",
+    "dns-tcp|12.186.153.128|53",
+    "dns-tcp|120.72.106.125|53",
+    "dns-tcp|121.146.121.183|53",
+    "dns-tcp|121.151.111.5|53",
+    "dns-tcp|121.152.181.152|53",
+    "dns-tcp|121.152.8.159|53",
+    "dns-tcp|121.185.49.175|53",
+    "dns-tcp|121.188.121.59|53",
+    "dns-tcp|122.116.8.109|53",
+    "dns-tcp|122.155.129.43|53",
+    "dns-tcp|122.252.241.166|53",
+    "dns-tcp|122.55.159.78|53",
+    "dns-tcp|122.55.4.89|53",
+    "dns-tcp|124.106.123.241|53",
+    "dns-tcp|124.106.151.65|53",
+    "dns-tcp|125.140.240.165|53",
+    "dns-tcp|125.206.12.134|53",
+    "dns-tcp|125.229.101.233|53",
+    "dns-tcp|125.53.77.150|53",
+    "dns-tcp|137.255.4.17|53",
+    "dns-tcp|138.0.207.117|53",
+    "dns-tcp|138.122.6.5|53",
+    "dns-tcp|138.186.155.1|53",
+    "dns-tcp|138.91.252.187|53",
+    "dns-tcp|139.91.235.18|53",
+    "dns-tcp|14.248.84.65|53",
+    "dns-tcp|14.51.109.49|53",
+    "dns-tcp|141.170.141.189|53",
+    "dns-tcp|143.0.111.78|53",
+    "dns-tcp|146.158.30.143|53",
+    "dns-tcp|148.243.126.229|53",
+    "dns-tcp|150.129.120.215|53",
+    "dns-tcp|152.206.201.49|53",
+    "dns-tcp|154.70.149.42|53",
+    "dns-tcp|162.191.88.204|53",
+    "dns-tcp|164.116.46.39|53",
+    "dns-tcp|168.181.247.20|53",
+    "dns-tcp|168.181.247.54|53",
+    "dns-tcp|168.205.124.9|53",
+    "dns-tcp|168.228.51.197|53",
+    "dns-tcp|170.150.155.85|53",
+    "dns-tcp|170.239.207.211|53",
+    "dns-tcp|173.196.48.146|53",
+    "dns-tcp|175.204.14.160|53",
+    "dns-tcp|176.103.68.25|53",
+    "dns-tcp|177.144.128.64|53",
+    "dns-tcp|177.221.41.221|53",
+    "dns-tcp|177.234.226.92|53",
+    "dns-tcp|177.241.245.222|53",
+    "dns-tcp|177.25.55.218|53",
+    "dns-tcp|177.84.120.203|53",
+    "dns-tcp|178.219.173.190|53",
+    "dns-tcp|178.235.148.35|53",
+    "dns-tcp|179.191.66.250|53",
+    "dns-tcp|179.228.207.216|53",
+    "dns-tcp|180.150.105.246|53",
+    "dns-tcp|181.10.18.243|53",
+    "dns-tcp|181.112.60.126|53",
+    "dns-tcp|181.115.203.138|53",
+    "dns-tcp|181.129.70.106|53",
+    "dns-tcp|181.143.27.98|53",
+    "dns-tcp|181.205.252.242|53",
+    "dns-tcp|181.209.119.114|53",
+    "dns-tcp|181.209.72.90|53",
+    "dns-tcp|181.48.218.42|53",
+    "dns-tcp|181.94.247.163|53",
+    "dns-tcp|182.16.171.164|53",
+    "dns-tcp|182.48.251.137|53",
+    "dns-tcp|185.101.185.149|53",
+    "dns-tcp|185.15.63.136|53",
+    "dns-tcp|186.124.22.114|53",
+    "dns-tcp|186.151.152.210|53",
+    "dns-tcp|186.215.192.243|53",
+    "dns-tcp|186.4.212.236|53",
+    "dns-tcp|186.5.211.1|53",
+    "dns-tcp|186.68.87.82|53",
+    "dns-tcp|187.44.0.18|53",
+    "dns-tcp|187.95.18.51|53",
+    "dns-tcp|188.170.5.117|53",
+    "dns-tcp|188.227.135.6|53",
+    "dns-tcp|188.43.20.57|53",
+    "dns-tcp|189.204.6.253|53",
+    "dns-tcp|189.56.123.82|53",
+    "dns-tcp|189.8.101.132|53",
+    "dns-tcp|190.104.173.150|53",
+    "dns-tcp|190.111.246.128|53",
+    "dns-tcp|190.113.125.182|53",
+    "dns-tcp|190.113.190.162|53",
+    "dns-tcp|190.145.164.130|53",
+    "dns-tcp|190.152.219.135|53",
+    "dns-tcp|190.186.1.46|53",
+    "dns-tcp|190.249.170.32|53",
+    "dns-tcp|190.64.151.74|53",
+    "dns-tcp|190.8.45.84|53",
+    "dns-tcp|190.82.70.214|53",
+    "dns-tcp|191.240.254.238|53",
+    "dns-tcp|191.97.8.148|53",
+    "dns-tcp|192.3.26.111|53",
+    "dns-tcp|193.106.58.211|53",
+    "dns-tcp|193.216.224.131|53",
+    "dns-tcp|193.93.237.230|53",
+    "dns-tcp|194.135.230.86|53",
+    "dns-tcp|194.31.5.18|53",
+    "dns-tcp|194.44.103.21|53",
+    "dns-tcp|194.58.32.42|53",
+    "dns-tcp|194.79.67.254|53",
+    "dns-tcp|195.159.253.130|53",
+    "dns-tcp|195.19.4.32|53",
+    "dns-tcp|195.208.108.75|53",
+    "dns-tcp|195.225.48.17|53",
+    "dns-tcp|195.228.81.117|53",
+    "dns-tcp|195.234.79.213|53",
+    "dns-tcp|196.25.155.102|53",
+    "dns-tcp|197.248.195.135|53",
+    "dns-tcp|197.253.36.34|53",
+    "dns-tcp|197.91.185.58|53",
+    "dns-tcp|198.11.176.202|53",
+    "dns-tcp|199.193.74.42|53",
+    "dns-tcp|199.44.194.2|53",
+    "dns-tcp|20.65.24.202|53",
+    "dns-tcp|200.106.167.195|53",
+    "dns-tcp|200.24.159.207|53",
+    "dns-tcp|201.184.175.242|53",
+    "dns-tcp|201.190.11.254|53",
+    "dns-tcp|201.194.193.31|53",
+    "dns-tcp|201.254.218.8|53",
+    "dns-tcp|202.129.196.242|53",
+    "dns-tcp|202.136.180.57|53",
+    "dns-tcp|202.153.210.109|53",
+    "dns-tcp|202.183.195.162|53",
+    "dns-tcp|202.29.225.26|53",
+    "dns-tcp|202.92.201.66|53",
+    "dns-tcp|203.129.25.39|53",
+    "dns-tcp|203.144.13.250|53",
+    "dns-tcp|203.153.41.205|53",
+    "dns-tcp|203.170.190.102|53",
+    "dns-tcp|203.186.102.170|53",
+    "dns-tcp|204.131.92.115|53",
+    "dns-tcp|205.168.155.0|53",
+    "dns-tcp|205.168.62.216|53",
+    "dns-tcp|206.84.63.62|53",
+    "dns-tcp|207.108.220.16|53",
+    "dns-tcp|207.204.114.244|53",
+    "dns-tcp|207.53.228.67|53",
+    "dns-tcp|209.10.242.245|53"
   ],
   "transition_counts": {
-    "accepted->rejected": 829,
-    "rejected->accepted": 248,
-    "candidate->accepted": 130,
-    "rejected->candidate": 128,
-    "candidate->rejected": 99,
-    "accepted->candidate": 76
+    "rejected->accepted": 407,
+    "accepted->rejected": 245,
+    "candidate->rejected": 127,
+    "accepted->candidate": 107,
+    "candidate->accepted": 97,
+    "rejected->candidate": 91
   },
   "status_changes": [
     {
-      "resolver": "dns-tcp|1.234.31.2|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|1.34.94.130|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|1.9.165.210|53",
+      "resolver": "dns-tcp|1.10.10.10|53",
       "from": "accepted",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|103.109.39.79|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|1.12.13.53|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|1.234.31.2|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|1.34.94.130|53",
+      "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.132.242.59|53",
-      "from": "candidate",
-      "to": "accepted"
+      "from": "accepted",
+      "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|103.137.156.3|53",
+      "resolver": "dns-tcp|103.132.52.32|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
       "resolver": "dns-tcp|103.138.121.112|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.141.200.98|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.146.54.168|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|103.146.54.46|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.153.48.234|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.153.66.34|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|103.170.173.101|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|103.173.106.182|53",
+      "resolver": "dns-tcp|103.146.54.146|53",
       "from": "candidate",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|103.173.106.59|53",
+      "resolver": "dns-tcp|103.146.54.172|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|103.146.54.217|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|103.147.191.23|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|103.148.112.146|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.153.48.234|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.112|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.176|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.182|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.195|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.196|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.197|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.233|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.237|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.245|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.47|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.7|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.86|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.90|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.173.106.98|53",
       "from": "candidate",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.178.72.14|53",
-      "from": "rejected",
-      "to": "accepted"
+      "from": "accepted",
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|103.178.72.172|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.178.72.183|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.178.72.238|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|103.178.73.110|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|103.178.72.183|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.178.72.47|53",
+      "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.178.73.155|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.178.73.158|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.178.73.178|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|103.178.73.158|53",
-      "from": "candidate",
-      "to": "rejected"
+      "resolver": "dns-tcp|103.178.73.182|53",
+      "from": "rejected",
+      "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|103.178.73.182|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|103.178.73.19|53",
+      "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|103.178.73.218|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.178.73.235|53",
-      "from": "rejected",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.178.73.245|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|103.178.73.249|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|103.178.73.27|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.178.73.54|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|103.178.73.57|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.178.73.58|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|103.178.73.51|53",
+      "from": "rejected",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|103.178.73.6|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|103.178.73.57|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.178.73.58|53",
+      "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|103.180.55.6|53",
+      "resolver": "dns-tcp|103.178.73.59|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|103.178.73.74|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.187.98.221|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.189.106.185|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|103.189.159.23|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|103.191.158.32|53",
+      "resolver": "dns-tcp|103.189.106.185|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.239.32.36|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|103.239.32.81|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|103.5.148.100|53",
       "from": "candidate",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|103.84.119.192|53",
+      "resolver": "dns-tcp|103.241.181.28|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|103.5.148.100|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|103.92.204.141|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|103.92.204.252|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
       "resolver": "dns-tcp|103.98.107.162|53",
-      "from": "accepted",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|103.98.107.171|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|104.245.144.98|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|107.130.51.137|53",
       "from": "accepted",
-      "to": "candidate"
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|109.197.71.34|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|109.199.77.76|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|110.164.193.206|53",
       "from": "candidate",
       "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|111.118.223.243|53",
+      "from": "candidate",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|112.78.1.53|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|113.160.232.172|53",
-      "from": "accepted",
+      "from": "rejected",
       "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|113.196.55.130|53",
-      "from": "candidate",
-      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|113.28.67.105|53",
-      "from": "accepted",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|114.33.53.151|53",
-      "from": "rejected",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|115.79.5.78|53",
-      "from": "rejected",
-      "to": "accepted"
+      "resolver": "dns-tcp|117.16.191.7|53",
+      "from": "accepted",
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|117.239.157.244|53",
-      "from": "accepted",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|118.3.227.163|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|118.99.210.36|53",
+      "resolver": "dns-tcp|119.59.113.138|53",
       "from": "candidate",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|119.59.113.138|53",
+      "resolver": "dns-tcp|12.221.3.59|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|121.202.148.156|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|122.15.192.21|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|122.210.62.171|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|122.53.179.133|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|123.176.98.140|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|123.30.27.24|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|124.83.13.150|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|125.209.101.172|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|126.249.167.161|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|126.249.167.193|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|119.59.117.3|53",
+      "resolver": "dns-tcp|126.249.64.222|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|131.255.136.11|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|132.148.83.193|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|120.72.106.125|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|139.162.49.7|53",
+      "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|122.15.192.21|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|122.210.62.171|53",
+      "resolver": "dns-tcp|139.180.191.175|53",
       "from": "accepted",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|122.53.179.133|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|123.176.98.140|53",
+      "resolver": "dns-tcp|139.180.210.235|53",
       "from": "accepted",
-      "to": "rejected"
+      "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|123.30.27.24|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|124.83.13.150|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|13.76.130.172|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|131.255.136.11|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|137.118.1.32|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|139.162.49.7|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|139.180.191.175|53",
+      "resolver": "dns-tcp|14.161.47.108|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|14.50.118.125|53",
-      "from": "rejected",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|141.154.0.68|53",
+      "resolver": "dns-tcp|145.128.210.203|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|144.91.123.182|53",
+      "resolver": "dns-tcp|147.135.207.73|53",
       "from": "accepted",
       "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|146.155.226.12|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|148.244.179.157|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|149.112.112.112|53",
-      "from": "candidate",
-      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|15.188.45.248|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|150.242.17.4|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|151.196.0.38|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|151.197.0.38|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|151.197.0.39|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|150.140.189.210|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|151.196.0.37|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|151.201.0.38|53",
+      "resolver": "dns-tcp|151.198.0.38|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|151.201.0.39|53",
-      "from": "rejected",
-      "to": "accepted"
+      "from": "accepted",
+      "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|151.202.0.85|53",
+      "resolver": "dns-tcp|151.202.0.84|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|151.203.0.84|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|151.80.145.143|53",
       "from": "rejected",
       "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|154.10.6.11|53",
+      "from": "accepted",
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|156.154.70.16|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|159.196.50.130|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|159.224.13.218|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|159.255.187.250|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|160.19.99.98|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|161.0.75.114|53",
+      "resolver": "dns-tcp|156.154.71.25|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|161.0.75.58|53",
+      "resolver": "dns-tcp|156.154.71.5|53",
       "from": "accepted",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|161.97.149.103|53",
-      "from": "accepted",
-      "to": "candidate"
+      "resolver": "dns-tcp|159.224.13.218|53",
+      "from": "candidate",
+      "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|162.17.81.57|53",
+      "resolver": "dns-tcp|159.255.187.250|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|160.19.99.98|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|161.0.75.114|53",
       "from": "rejected",
-      "to": "candidate"
+      "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|162.214.74.95|53",
+      "resolver": "dns-tcp|161.0.75.58|53",
       "from": "candidate",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|164.163.133.21|53",
+      "resolver": "dns-tcp|161.97.149.103|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|162.210.104.17|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|165.87.201.242|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|166.102.165.11|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|167.86.109.163|53",
+      "resolver": "dns-tcp|162.214.74.95|53",
       "from": "accepted",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|168.154.160.5|53",
+      "resolver": "dns-tcp|162.241.132.129|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
+      "resolver": "dns-tcp|163.47.202.150|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|164.124.107.9|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|164.163.133.21|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|165.87.201.242|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|166.102.165.11|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|166.102.165.13|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|168.154.160.5|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
       "resolver": "dns-tcp|170.0.15.49|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|170.246.105.242|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.36.100|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|172.64.36.11|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|172.64.36.147|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.36.166|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|172.64.36.196|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.36.214|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|172.64.36.247|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.36.41|53",
       "from": "accepted",
-      "to": "rejected"
+      "to": "candidate"
     },
     {
       "resolver": "dns-tcp|172.64.36.69|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|172.64.37.108|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.37.126|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|172.64.37.151|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.37.163|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|172.64.37.169|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|172.64.37.151|53",
+      "resolver": "dns-tcp|172.64.37.216|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|172.64.37.244|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|172.64.37.2|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.37.3|53",
       "from": "accepted",
-      "to": "rejected"
+      "to": "candidate"
     },
     {
       "resolver": "dns-tcp|172.64.37.62|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.37.75|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|172.64.46.159|53",
-      "from": "accepted",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|172.64.46.83|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|172.64.47.124|53",
       "from": "accepted",
-      "to": "rejected"
+      "to": "candidate"
     },
     {
       "resolver": "dns-tcp|172.64.47.67|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|173.163.101.137|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|173.223.98.137|53",
-      "from": "candidate",
-      "to": "rejected"
+      "resolver": "dns-tcp|173.223.101.9|53",
+      "from": "accepted",
+      "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|173.223.98.168|53",
-      "from": "candidate",
+      "resolver": "dns-tcp|173.223.98.137|53",
+      "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|173.223.98.174|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|173.223.98.180|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|173.223.98.205|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|173.223.98.213|53",
       "from": "candidate",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|173.223.98.29|53",
+      "resolver": "dns-tcp|173.223.98.180|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|173.223.98.205|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|173.223.98.213|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
+      "resolver": "dns-tcp|173.223.98.29|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
       "resolver": "dns-tcp|173.223.98.69|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|173.223.99.103|53",
       "from": "candidate",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|173.223.99.162|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|173.223.99.226|53",
       "from": "candidate",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|173.223.99.226|53",
+      "resolver": "dns-tcp|173.223.99.26|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|173.223.99.56|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|173.223.99.82|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|176.104.57.223|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|173.223.99.250|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|173.223.99.82|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|173.227.163.200|53",
-      "from": "accepted",
+      "resolver": "dns-tcp|176.12.122.226|53",
+      "from": "rejected",
       "to": "candidate"
     },
     {
       "resolver": "dns-tcp|176.9.1.117|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|177.200.196.85|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|178.124.148.226|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|178.158.234.89|53",
+      "resolver": "dns-tcp|177.131.18.34|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|177.139.163.26|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|178.73.210.182|53",
+      "resolver": "dns-tcp|177.200.196.85|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|177.87.96.4|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|178.124.148.226|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|178.158.234.89|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|178.239.225.58|53",
+      "from": "accepted",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|178.248.211.174|53",
       "from": "candidate",
       "to": "accepted"
     },
     {
+      "resolver": "dns-tcp|178.248.211.216|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|178.73.210.182|53",
+      "from": "accepted",
+      "to": "rejected"
+    },
+    {
       "resolver": "dns-tcp|180.184.2.2|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|181.129.42.138|53",
       "from": "rejected",
       "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|180.193.187.209|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|181.129.36.242|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|181.129.69.226|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
       "resolver": "dns-tcp|181.143.204.98|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|181.188.148.18|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|181.204.20.138|53",
       "from": "candidate",
       "to": "rejected"
     },
     {
       "resolver": "dns-tcp|181.205.204.163|53",
-      "from": "rejected",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|181.205.219.202|53",
-      "from": "candidate",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "candidate"
     },
     {
       "resolver": "dns-tcp|181.205.241.34|53",
-      "from": "rejected",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|181.209.104.234|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|181.48.195.157|53",
       "from": "candidate",
       "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|181.48.195.159|53",
+      "from": "rejected",
+      "to": "candidate"
     },
     {
       "resolver": "dns-tcp|181.48.200.174|53",
-      "from": "candidate",
-      "to": "rejected"
+      "from": "rejected",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|181.49.101.226|53",
-      "from": "candidate",
-      "to": "accepted"
+      "from": "accepted",
+      "to": "candidate"
     },
     {
       "resolver": "dns-tcp|181.49.210.138|53",
-      "from": "accepted",
-      "to": "candidate"
+      "from": "candidate",
+      "to": "accepted"
     },
     {
       "resolver": "dns-tcp|181.49.39.14|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|182.156.152.244|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|182.93.84.123|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|185.145.126.191|53",
+      "from": "rejected",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|185.165.96.225|53",
       "from": "accepted",
-      "to": "rejected"
+      "to": "candidate"
     },
     {
-      "resolver": "dns-tcp|182.93.25.100|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|183.107.106.231|53",
+      "resolver": "dns-tcp|185.170.32.31|53",
       "from": "candidate",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|185.23.114.146|53",
+      "resolver": "dns-tcp|185.170.35.60|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|185.228.168.168|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
-      "resolver": "dns-tcp|185.234.52.80|53",
+      "resolver": "dns-tcp|185.246.67.194|53",
       "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|185.247.225.17|53",
-      "from": "candidate",
-      "to": "accepted"
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|185.30.45.241|53",
+      "from": "rejected",
+      "to": "candidate"
+    },
+    {
+      "resolver": "dns-tcp|185.93.180.131|53",
+      "from": "candidate",
+      "to": "accepted"
+    },
+    {
+      "resolver": "dns-tcp|186.176.200.35|53",
+      "from": "candidate",
+      "to": "rejected"
+    },
+    {
+      "resolver": "dns-tcp|186.179.241.146|53",
       "from": "accepted",
       "to": "rejected"
     },
     {
-      "resolver": "dns-tcp|185.84.19.115|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|185.93.180.131|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|186.176.200.35|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|186.194.160.118|53",
+      "resolver": "dns-tcp|186.248.66.34|53",
       "from": "rejected",
       "to": "accepted"
     },
     {
       "resolver": "dns-tcp|186.96.11.240|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|186.97.130.130|53",
-      "from": "rejected",
-      "to": "accepted"
+      "from": "accepted",
+      "to": "rejected"
     },
     {
       "resolver": "dns-tcp|186.97.194.162|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|187.141.176.81|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|187.188.199.38|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|187.189.126.246|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|187.44.0.18|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|188.247.113.232|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|188.6.164.43|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|189.211.77.206|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|189.223.164.81|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|189.223.164.93|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|189.223.164.9|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|189.56.123.82|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.119.105.85|53",
       "from": "accepted",
       "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.128.225.58|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|190.14.203.242|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.145.16.238|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|190.145.215.198|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.145.237.182|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.167.220.185|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.181.50.226|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|190.186.1.46|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|190.249.170.32|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|192.227.71.86|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|192.3.26.111|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|193.138.92.129|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|193.138.92.130|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|193.47.83.251|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|193.95.221.141|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|194.146.249.146|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|194.158.78.137|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|194.172.160.4|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|194.186.215.150|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|194.44.139.88|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|194.48.151.130|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|194.48.151.145|53",
-      "from": "rejected",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|194.79.67.254|53",
-      "from": "candidate",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|195.10.195.195|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|195.140.195.21|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|195.178.33.46|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|195.205.39.17|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|195.228.230.148|53",
-      "from": "accepted",
-      "to": "rejected"
-    },
-    {
-      "resolver": "dns-tcp|195.243.99.35|53",
-      "from": "candidate",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|196.251.156.82|53",
-      "from": "accepted",
-      "to": "candidate"
-    },
-    {
-      "resolver": "dns-tcp|197.210.211.1|53",
-      "from": "rejected",
-      "to": "accepted"
-    },
-    {
-      "resolver": "dns-tcp|199.45.32.37|53",
-      "from": "accepted",
-      "to": "rejected"
     }
   ],
-  "status_changes_total": 1510,
+  "status_changes_total": 1074,
   "truncated": true
 }
