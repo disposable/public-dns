@@ -3,20 +3,21 @@
 - Corpus version: `dev`
 - Schema version: `2`
 - Generator version: `0.1.1`
-- Generated at: `2026-12-09T14:53:08Z`
+- Generated at: `2026-12-10T16:53:42Z`
 - Candidates seen: `53`
-- Accepted probes: `49`
-- Rejected probes: `4`
+- Accepted probes: `48`
+- Rejected probes: `5`
 
 ## Accepted Counts
 
-- `negative_generated`: 7
+- `negative_generated`: 6
 - `positive_consensus`: 7
 - `positive_exact`: 35
 
 ## Rejected By Reason
 
 - `exact_rrset_mismatch`: 4
+- `insufficient_baseline_consensus`: 1
 
 ## Baseline Resolvers
 
@@ -36,6 +37,7 @@
 - `z.nic.de.` -> `exact_rrset_mismatch`
 - `b.dns.jp.` -> `exact_rrset_mismatch`
 - `h.dns.jp.` -> `exact_rrset_mismatch`
+- `org.` -> `insufficient_baseline_consensus`
 
 ## Sources
 
