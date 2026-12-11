@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "corpus_version": "dev",
-  "generated_at": "2026-12-10T16:53:42Z",
+  "generated_at": "2026-12-11T18:12:08Z",
   "generator_version": "0.1.1",
   "sources_used": [
     "https://www.iana.org/domains/root/servers",
@@ -21,15 +21,13 @@
   "accepted_counts": {
     "positive_exact": 35,
     "positive_consensus": 7,
-    "negative_generated": 6
+    "negative_generated": 7
   },
   "rejected_counts": {
-    "positive_exact": 4,
-    "negative_generated": 1
+    "positive_exact": 4
   },
   "rejected_by_reason": {
-    "exact_rrset_mismatch": 4,
-    "insufficient_baseline_consensus": 1
+    "exact_rrset_mismatch": 4
   },
   "baseline_resolvers_used": [
     "1.1.1.1",

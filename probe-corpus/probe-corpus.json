@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "corpus_version": "dev",
-  "generated_at": "2026-12-10T16:53:42Z",
+  "generated_at": "2026-12-11T18:12:08Z",
   "probes": [
     {
       "id": "positive-exact-a-root-servers-net-a",
@@ -764,6 +764,20 @@
       "notes": null
     },
     {
+      "id": "negative-generated-org-a",
+      "kind": "negative_generated",
+      "qtype": "A",
+      "expected_mode": "nxdomain",
+      "qname": null,
+      "qname_template": "{uuid}.org.",
+      "expected_answers": [],
+      "expected_nameservers": [],
+      "parent_zone": "org.",
+      "source": "negative-parent-pool",
+      "stability_score": 0.8,
+      "notes": null
+    },
+    {
       "id": "negative-generated-uk-a",
       "kind": "negative_generated",
       "qtype": "A",
@@ -806,6 +820,6 @@
   "probe_counts": {
     "positive_exact": 35,
     "positive_consensus": 7,
-    "negative_generated": 6
+    "negative_generated": 7
   }
 }
