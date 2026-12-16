@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "corpus_version": "dev",
-  "generated_at": "2026-12-15T21:42:08Z",
+  "generated_at": "2026-12-16T13:29:15Z",
   "generator_version": "0.1.1",
   "sources_used": [
     "https://www.iana.org/domains/root/servers",
