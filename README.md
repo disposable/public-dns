@@ -26,26 +26,26 @@ reproduction steps.
 <!-- GENERATED_STATS_START -->
 ## 30-Day Validation Stats
 
-- Latest run: `2026-12-28` (`run_id=52269543978`)
+- Latest run: `2026-12-29` (`run_id=52492358466`)
 - Runs tracked: `29`
-- Latest totals: `3729` accepted, `366` candidate, `9990` rejected, `3691` filtered
-- 30-day trend: accepted `-50`, rejected `-553`
-- Currently quarantined DNS hosts: `787`
+- Latest totals: `3907` accepted, `296` candidate, `10777` rejected, `4316` filtered
+- 30-day trend: accepted `+178`, rejected `+787`
+- Currently quarantined DNS hosts: `800`
 
 ### Latest Run Changes
 
-- Compared to `2026-12-27`: `+723` new, `-1331` removed, `1036` status changes
-- Status transitions: rejected->accepted `297`, accepted->rejected `280`, candidate->rejected `145`, accepted->candidate `125`, rejected->candidate `120`, candidate->accepted `69`
+- Compared to `2026-12-28`: `+1784` new, `-889` removed, `1289` status changes
+- Status transitions: accepted->rejected `458`, rejected->accepted `409`, candidate->accepted `138`, candidate->rejected `112`, rejected->candidate `104`, accepted->candidate `68`
 
 ### Top Rejection Reasons
 
 | Reason | Count |
 | --- | ---: |
-| `timeout_or_error` | 284407 |
-| `timeout_rate_high` | 244269 |
-| `no_latency_samples` | 227728 |
-| `recent_failure_streak` | 208741 |
-| `udp_only` | 165339 |
+| `timeout_or_error` | 283579 |
+| `timeout_rate_high` | 243984 |
+| `no_latency_samples` | 227618 |
+| `recent_failure_streak` | 214250 |
+| `udp_only` | 164688 |
 
 Hosts that are `rejected` for 14 consecutive daily runs are quarantined for 90 days before they are tested again.
 <!-- GENERATED_STATS_END -->
